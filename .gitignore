@@ -1,6 +1,6 @@
-build/ 
-dest/ 
-*.class 
-*.log 
-*.tmp 
-*.war 
+build/  
+dest/  
+*.class  
+*.log  
+*.tmp  
+*.war  
